@@ -9,7 +9,7 @@ This repository contains an end-to-end Data Engineering (ETL) and Machine Learni
 
 ## 🛠️ Tech Stack & Technologies Used
 * **Languages:** Python (Pandas, NumPy)
-* **Databases:** MySQL / MongoDB
+* **Databases:** postgresql
 * **Machine Learning:** Scikit-Learn
 * **Version Control:** Git & GitHub
 
